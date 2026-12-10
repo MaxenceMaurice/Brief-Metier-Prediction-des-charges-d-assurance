@@ -32,7 +32,7 @@ Analyse univariée et bivariée, tests statistiques (ANOVA, p-value), transforma
 - Corrélations avec les charges : âge 0,30, IMC 0,20, nombre d'enfants 0,07.
 - L'effet de l'IMC semble dépendre du statut fumeur (interaction `smoker × bmi`).
 
-### `04_data_preparation.ipynb` : semaine 2
+### `preparation_et_modelisation_assurance` : semaine 2
 1. Contrôle de la qualité des données (doublons, valeurs manquantes) ;
 2. Traitement des valeurs aberrantes : **conservées** (situations médicales réelles) ;
 3. Feature engineering : `age_squared`, `is_obese`, `bmi_smoker`, `obese_smoker` ;
@@ -61,7 +61,7 @@ Analyse univariée et bivariée, tests statistiques (ANOVA, p-value), transforma
 │       └── preprocessing_pipeline*.joblib     # Pipelines sauvegardés
 ├── notebooks/
 │   ├── 02_analyse_univariee_bivariee_1.ipynb  # Semaine 1
-│   └── 04_data_preparation.ipynb              # Semaine 2
+│   └── preparation_et_modelisation_assurance  # Semaine 2
 ├── .gitignore
 ├── requirements.txt
 └── README.md
